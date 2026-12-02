@@ -1,0 +1,17 @@
+{
+  "name": "LEXDAILY \u2014 Indian IP & Media Law",
+  "short_name": "LEXDAILY",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#101a2d",
+  "description": "Daily Indian trademark, copyright and media law briefing.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
